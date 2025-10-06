@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@theme {
+  /* Orange color palette */
+  --color-white: #F7F7F7;
+  --color-gold: #FFB22C;
+  
+  /* Blue color palette */
+  --color-black: #000000;
+  --color-blue-dark: #1D4ED8;
+}
+/* Ensure all visible slides are fully opaque */
+.swiper-slide { opacity: 1 !important; }
+.swiper-slide-visible { opacity: 1 !important; }
+/* In case a global rule dims aria-hidden elements */
+.swiper-slide[aria-hidden="true"] { opacity: 1 !important; }
+.w-100 {
+  width: 100% !important;
+}
+/* Utility */
+.w-100 {
+  width: 100% !important;
+}
+
+article.blog {
+  font-family: 'Inter', sans-serif;
+  color: #1f2937;
+  line-height: 1.75;
+  font-size: 1rem;
+}
+
+/* Headings */
+article.blog h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #2b303b;
+  line-height: 1.25;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 0.5rem;
+}
+
+article.blog h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-top: 1.75rem;
+  margin-bottom: 1rem;
+  color: #2b303b;
+}
+
+article.blog h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: #374151;
+}
+
+/* Paragraphs */
+article.blog p {
+  margin-bottom: 1.25rem;
+  color: #374151;
+}
+
+/* Lists */
+article.blog ul,
+article.blog ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+article.blog ul li {
+  list-style-type: disc;
+  margin-bottom: 0.5rem;
+}
+
+article.blog ol li {
+  list-style-type: decimal;
+  margin-bottom: 0.5rem;
+}
+
+/* Links */
+article.blog a {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+article.blog a:hover {
+  color: #1d4ed8;
+}
+
+/* Images */
+article.blog img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  margin: 1.5rem 0;
+}
+
+/* Code Blocks */
+article.blog pre,
+article.blog code {
+  background-color: #f9fafb;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-family: Menlo, Monaco, Consolas, monospace;
+  font-size: 0.95rem;
+  overflow-x: auto;
+}
+
+/* Blockquotes */
+article.blog blockquote {
+  padding-left: 1rem;
+  border-left: 4px solid #d1d5db;
+  color: #4b5563;
+  font-style: italic;
+  margin: 1.5rem 0;
+}
+/* Add to your global CSS */
+.swiper-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Optional: Add a fade effect to the edges */
+.swiper-container {
+  padding: 0 20px;
+}
+
+.overflow-y-auto::-webkit-scrollbar {
+  width: 4px;
+}
+.overflow-y-auto::-webkit-scrollbar-thumb {
+  background-color: #c3cdd9;
+  border-radius: 2px;
+}
