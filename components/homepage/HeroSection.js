@@ -15,7 +15,7 @@ const exo2 = Exo_2({
 
 export default function HeroSection() {
   return (
-    <section className="relative isolate min-h-[80vh] lg:min-h-[100vh] overflow-hidden bg-slate-900 text-white">
+    <section className="relative isolate min-h-[75vh] lg:min-h-[100vh] overflow-hidden bg-slate-900 text-white">
       {/* Background Images with Animation */}
       <motion.div
         initial={{ opacity: 0, scale: 1.1 }}
@@ -43,7 +43,7 @@ export default function HeroSection() {
       </motion.div>
 
       {/* Content wrapper */}
-      <div className="relative z-10 mx-auto flex max-w-7xl flex-col lg:justify-center justify-around lg:gap-6 gap-40 px-4 sm:px-6 lg:px-8 min-h-[80vh] lg:min-h-[100vh] py-10">
+      <div className="relative z-10 mx-auto flex max-w-7xl flex-col lg:justify-center justify-around lg:gap-6 gap-52 px-4 sm:px-6 lg:px-8 min-h-[80vh] lg:min-h-[100vh] py-10">
         {/* Top text */}
         <div className="max-w-3xl text-center pt-10 lg:text-left">
           <motion.h1
